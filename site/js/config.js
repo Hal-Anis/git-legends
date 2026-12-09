@@ -7,7 +7,7 @@ window.TEAM_CONFIG = {
     "Ada Lovelace",
     "Linus Torvalds",
     "Grace Hopper",
-    "Margaret Hamilton"
+    "Lebron James"
   ],
   build: null
 };
